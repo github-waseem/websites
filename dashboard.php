@@ -42,7 +42,7 @@ $user = mysqli_fetch_assoc($result);
             <div class="nav-right">
                 <a href="index.php" class="nav-link">
                     <i class="fas fa-home"></i> Home
-                </a>
+                </a>          
                 <div class="user-menu">
                     <button class="user-btn" onclick="toggleUserMenu()">
                         <i class="fas fa-user-circle"></i>

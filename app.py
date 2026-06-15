@@ -28,4 +28,4 @@ def calculate():
 
 if __name__ == '__main__':
     # Run on localhost (127.0.0.1) and port 8080
-    app.run(host='127.0.0.1', debug=True, port=8080)
+    app.run(host='127.0.0.1', debug=True, port=8085)
